@@ -1,6 +1,6 @@
 # Forgotten Kingdom Protocols
 
-> **Finished.** For the version to try, see [trickster-protocol](https://github.com/cambridgetcg/trickster-protocol). Archived in December 2026.
+> **Finished.** It still runs with `python3 server.py`. A related but separate program is [trickster-protocol](https://github.com/cambridgetcg/trickster-protocol). Archived in December 2026.
 
 > The dead RFCs are not dead. They are sleeping wisdom. We woke them up.
 
